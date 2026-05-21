@@ -381,6 +381,10 @@ var syscontSyscallAllowRestrList = []string{
 var syscallTrapList = []string{
 	"mount",
 	"umount2",
+	"statfs",
+	"statfs64",
+	"fstatfs",
+	"fstatfs64",
 }
 
 // AddSyscallTraps modifies the given libcontainer config to add seccomp-notification
